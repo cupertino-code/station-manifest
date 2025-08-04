@@ -3,9 +3,11 @@
 
     <remote fetch="https://git.yoctoproject.org/git" name="yocto"/>
     <remote fetch="https://git.openembedded.org" name="openembedded"/>
+    <remote fetch="https://github.com/cupertino-code" name="company"/>
 
     <project name="poky" remote="yocto" revision="scarthgap" path="poky"/>
     <project name="meta-openembedded" remote="openembedded" revision="scarthgap" path="meta-openembedded"/>
     <project name="meta-raspberrypi" remote="yocto" revision="scarthgap" path="meta-raspberrypi"/>
+    <project name="meta-station" remote="company" revision="scarthgap" path="meta-station"/>
 
 </manifest>
